@@ -1,0 +1,47 @@
+# Core async and networking
+websockets>=12.0
+aiohttp>=3.9.0
+
+# Financial APIs
+finnhub-python>=2.4.18
+alpaca-py>=0.28.0
+
+# Data processing and storage
+redis>=5.0.0
+aioredis>=2.0.0
+numpy>=1.21.0
+
+# Machine Learning & NLP
+torch>=2.0.0
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+
+# Technical Analysis
+ta-lib>=0.4.25
+
+# Multi-Agent Framework
+pyautogen>=0.2.0
+
+# Additional utilities
+requests>=2.31.0
+plotly>=5.17.0
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+alpaca-trade-api>=3.0.0
+
+# Web Dashboard
+streamlit>=1.28.0
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Data Science & Visualization
+plotly>=5.17.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+loguru>=0.7.0
+tqdm>=4.66.0
